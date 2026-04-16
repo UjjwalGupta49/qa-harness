@@ -1,4 +1,4 @@
-# Srishti QA Harness
+# Agent QA Harness
 
 A comprehensive toolkit for formal QA engineering and software testing of web environments and websites. The repository combines standalone CLI tools for automated testing with Claude Code agent skills for interactive browser automation and test authoring.
 
